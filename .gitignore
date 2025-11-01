@@ -1,0 +1,6 @@
+/.env
+/.pytest_cache
+/.venv
+/alembic
+/uploads
+/__pycache__
